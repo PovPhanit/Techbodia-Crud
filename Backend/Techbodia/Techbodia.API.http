@@ -1,0 +1,6 @@
+@Techbodia_HostAddress = http://localhost:5189
+
+GET {{Techbodia_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

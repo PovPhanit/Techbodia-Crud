@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using System.Security.Claims;
 using Techbodia.API.CustomActionFilters;
@@ -9,6 +10,7 @@ namespace Techbodia.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize]
     public class NotesController : ControllerBase
     {
         private readonly INoteService _service;
@@ -21,10 +23,15 @@ namespace Techbodia.API.Controllers
 
         private Guid GetUserId()
         {
-            var sub = User.FindFirst(ClaimTypes.NameIdentifier)?.Value ?? User.FindFirst(System.IdentityModel.Tokens.Jwt.JwtRegisteredClaimNames.Sub)?.Value;
-            logger.LogWarning($"Wanning : {sub}");
+            var sub = User.FindFirst(ClaimTypes.NameIdentifier)?.Value
+                      ?? User.FindFirst(System.IdentityModel.Tokens.Jwt.JwtRegisteredClaimNames.Sub)?.Value;
+
+            if (string.IsNullOrEmpty(sub))
+                throw new UnauthorizedAccessException("User not authenticated");
+
             return Guid.Parse(sub);
         }
+
 
         [HttpGet]
         public async Task<IActionResult> List([FromQuery] string? search, [FromQuery] string? sortBy, [FromQuery] bool desc = true, [FromQuery] int limit = 6, [FromQuery] int offset = 0)

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "0ZOGhNxkGso=",
+  "dgSpecHash": "EQ46swzrIec=",
   "success": true,
-  "projectFilePath": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Techbodia.API.csproj",
+  "projectFilePath": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Techbodia.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\MSI\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\MSI\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",

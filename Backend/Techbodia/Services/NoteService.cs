@@ -23,13 +23,14 @@ namespace Techbodia.API.Services
 
         public async Task<Note> CreateAsync(Guid userId, NoteCreateDto dto)
         {
+
             var note = new Note
             {
                 Id = Guid.NewGuid(),
                 UserId = userId,
                 Title = dto.Title,
                 Content = dto.Content,
-                CreatedAt = DateTime.UtcNow,
+                CreatedAt = DateTime.Now,
                 UpdatedAt = null
             };
             await _noteRepo.CreateAsync(note);
@@ -42,7 +43,7 @@ namespace Techbodia.API.Services
             if (existing == null) throw new Exception("Not found or not allowed");
             existing.Title = dto.Title;
             existing.Content = dto.Content;
-            existing.UpdatedAt = DateTime.UtcNow;
+            existing.UpdatedAt = DateTime.Now;
             await _noteRepo.UpdateAsync(existing);
         }
 

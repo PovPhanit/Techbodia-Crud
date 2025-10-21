@@ -1,73 +1,73 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\",
+  "WorkspaceRootPath": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\dtos\\notedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\dtos\\notedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\services\\noteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\services\\noteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\services\\noteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\services\\inoteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\services\\inoteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\services\\inoteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\controllers\\notescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\dtos\\notedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\dtos\\notedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\repositorys\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\repositorys\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\repositorys\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\customactionfilters\\validatemodelattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\customactionfilters\\validatemodelattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\customactionfilters\\validatemodelattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\repositorys\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\repositorys\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\repositorys\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\repositorys\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\repositorys\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\repositorys\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\repositorys\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\repositorys\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\repositorys\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\phanit\\2. c#\\microservice eshop\\techbodia\\techbodia\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|c:\\users\\msi\\desktop\\frontend\\backend\\techbodia\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8FD884A-1B6F-462F-8C77-011560E7A083}|Techbodia\\Techbodia.API.csproj|solutionrelative:techbodia\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -78,54 +78,40 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "IAuthService.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Services\\IAuthService.cs",
-              "RelativeDocumentMoniker": "Techbodia\\Services\\IAuthService.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Services\\IAuthService.cs",
-              "RelativeToolTip": "Techbodia\\Services\\IAuthService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T06:02:54.036Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "NoteService.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Services\\NoteService.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Services\\NoteService.cs",
               "RelativeDocumentMoniker": "Techbodia\\Services\\NoteService.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Services\\NoteService.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Services\\NoteService.cs",
               "RelativeToolTip": "Techbodia\\Services\\NoteService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwDMAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-20T06:15:50.919Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "NoteDtos.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\DTOs\\NoteDtos.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\DTOs\\NoteDtos.cs",
               "RelativeDocumentMoniker": "Techbodia\\DTOs\\NoteDtos.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\DTOs\\NoteDtos.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\DTOs\\NoteDtos.cs",
               "RelativeToolTip": "Techbodia\\DTOs\\NoteDtos.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T05:54:42.177Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-20T05:54:42.177Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
               "Title": "INoteRepository.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Repositorys\\INoteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Repositorys\\INoteRepository.cs",
               "RelativeDocumentMoniker": "Techbodia\\Repositorys\\INoteRepository.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Repositorys\\INoteRepository.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Repositorys\\INoteRepository.cs",
               "RelativeToolTip": "Techbodia\\Repositorys\\INoteRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -135,63 +121,60 @@
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "AuthDtos.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\DTOs\\AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\DTOs\\AuthDtos.cs",
               "RelativeDocumentMoniker": "Techbodia\\DTOs\\AuthDtos.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\DTOs\\AuthDtos.cs",
               "RelativeToolTip": "Techbodia\\DTOs\\AuthDtos.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T05:54:01.401Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-20T05:54:01.401Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "NotesController.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Controllers\\NotesController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Controllers\\NotesController.cs",
               "RelativeDocumentMoniker": "Techbodia\\Controllers\\NotesController.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Controllers\\NotesController.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Controllers\\NotesController.cs",
               "RelativeToolTip": "Techbodia\\Controllers\\NotesController.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCMAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowDoAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-20T06:18:04.415Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Controllers\\AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "Techbodia\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Controllers\\AuthController.cs",
               "RelativeToolTip": "Techbodia\\Controllers\\AuthController.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T06:17:14.631Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-20T06:17:14.631Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Services\\AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Services\\AuthService.cs",
               "RelativeDocumentMoniker": "Techbodia\\Services\\AuthService.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Services\\AuthService.cs",
               "RelativeToolTip": "Techbodia\\Services\\AuthService.cs",
               "ViewState": "AgIAACwAAAAAAAAAAAAwwEcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T06:03:24.656Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-20T06:03:24.656Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Program.cs",
               "RelativeDocumentMoniker": "Techbodia\\Program.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Program.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Program.cs",
               "RelativeToolTip": "Techbodia\\Program.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAGcAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-20T05:33:49.293Z",
               "EditorCaption": ""
@@ -200,61 +183,70 @@
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "ValidateModelAttribute.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\CustomActionFilters\\ValidateModelAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\CustomActionFilters\\ValidateModelAttribute.cs",
               "RelativeDocumentMoniker": "Techbodia\\CustomActionFilters\\ValidateModelAttribute.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\CustomActionFilters\\ValidateModelAttribute.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\CustomActionFilters\\ValidateModelAttribute.cs",
               "RelativeToolTip": "Techbodia\\CustomActionFilters\\ValidateModelAttribute.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T01:03:03.983Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-21T01:03:03.983Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Note.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Models\\Note.cs",
-              "RelativeDocumentMoniker": "Techbodia\\Models\\Note.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Models\\Note.cs",
-              "RelativeToolTip": "Techbodia\\Models\\Note.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T05:52:27.369Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
               "Title": "INoteService.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Services\\INoteService.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Services\\INoteService.cs",
               "RelativeDocumentMoniker": "Techbodia\\Services\\INoteService.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Services\\INoteService.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Services\\INoteService.cs",
               "RelativeToolTip": "Techbodia\\Services\\INoteService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-20T06:15:38.05Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Techbodia\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Techbodia\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:02:54.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Note.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Models\\Note.cs",
+              "RelativeDocumentMoniker": "Techbodia\\Models\\Note.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Models\\Note.cs",
+              "RelativeToolTip": "Techbodia\\Models\\Note.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:52:27.369Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 9,
               "Title": "NoteRepository.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Repositorys\\NoteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Repositorys\\NoteRepository.cs",
               "RelativeDocumentMoniker": "Techbodia\\Repositorys\\NoteRepository.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Repositorys\\NoteRepository.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Repositorys\\NoteRepository.cs",
               "RelativeToolTip": "Techbodia\\Repositorys\\NoteRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T05:59:42.141Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-20T05:59:42.141Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
               "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Repositorys\\UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Repositorys\\UserRepository.cs",
               "RelativeDocumentMoniker": "Techbodia\\Repositorys\\UserRepository.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Repositorys\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Repositorys\\UserRepository.cs",
               "RelativeToolTip": "Techbodia\\Repositorys\\UserRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -264,9 +256,9 @@
               "$type": "Document",
               "DocumentIndex": 14,
               "Title": "IUserRepository.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Repositorys\\IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Repositorys\\IUserRepository.cs",
               "RelativeDocumentMoniker": "Techbodia\\Repositorys\\IUserRepository.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Repositorys\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Repositorys\\IUserRepository.cs",
               "RelativeToolTip": "Techbodia\\Repositorys\\IUserRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -276,9 +268,9 @@
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\appsettings.json",
               "RelativeDocumentMoniker": "Techbodia\\appsettings.json",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\appsettings.json",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\appsettings.json",
               "RelativeToolTip": "Techbodia\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -288,9 +280,9 @@
               "$type": "Document",
               "DocumentIndex": 16,
               "Title": "User.cs",
-              "DocumentMoniker": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Models\\User.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Models\\User.cs",
               "RelativeDocumentMoniker": "Techbodia\\Models\\User.cs",
-              "ToolTip": "C:\\Phanit\\2. C#\\Microservice Eshop\\Techbodia\\Techbodia\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\MSI\\Desktop\\Frontend\\Backend\\Techbodia\\Models\\User.cs",
               "RelativeToolTip": "Techbodia\\Models\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

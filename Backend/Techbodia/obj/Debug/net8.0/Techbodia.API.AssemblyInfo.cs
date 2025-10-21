@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Techbodia.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c80a6c3e07f50c20e776eb1b8e6eb373a72a71ad")]
 [assembly: System.Reflection.AssemblyProductAttribute("Techbodia.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Techbodia.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
